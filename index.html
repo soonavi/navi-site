@@ -3,18 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Navi Marketing — AI that books more jobs and loses fewer leads</title>
-<meta name="description" content="Navi Marketing builds and runs the AI that answers your phone, follows up with every lead, and keeps your calendar full. Built for local businesses in Jacksonville, FL.">
+<title>Missed-Call Recovery for Tampa HVAC Shops | Navi Marketing</title>
+<meta name="description" content="When your HVAC shop can't get to the phone, the caller gets answered or texted back and can book a visit. Built for owner-run shops in Tampa.">
+<link rel="canonical" href="https://navimarketing.xyz/">
 <meta name="theme-color" content="#0C1C2C">
 
 <!-- Open Graph / social -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Navi Marketing — AI that books more jobs and loses fewer leads">
-<meta property="og:description" content="We build the AI that answers your phone, follows up with every lead, and keeps your calendar full. You run the business, we handle what falls through the cracks.">
+<meta property="og:title" content="Missed-Call Recovery for Tampa HVAC Shops | Navi Marketing">
+<meta property="og:description" content="When your HVAC shop can't get to the phone, the caller gets answered or texted back and can book a visit. Built for owner-run shops in Tampa.">
+<meta property="og:url" content="https://navimarketing.xyz/">
 <meta property="og:site_name" content="Navi Marketing">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Navi Marketing — AI that books more jobs and loses fewer leads">
-<meta name="twitter:description" content="AI systems that make the phone ring and the calendar fill, built for local businesses.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Missed-Call Recovery for Tampa HVAC Shops | Navi Marketing">
+<meta name="twitter:description" content="When your HVAC shop can't get to the phone, the caller gets answered or texted back and can book a visit. Built for owner-run shops in Tampa.">
 
 <!-- Inline SVG favicon (matches the brand mark, no extra request) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='tg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2316334E'/%3E%3Cstop offset='1' stop-color='%230A1826'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='118' fill='url(%23tg)'/%3E%3Crect x='4' y='4' width='504' height='504' rx='114' fill='none' stroke='%2338BDF8' stroke-opacity='0.45' stroke-width='5'/%3E%3Cpath d='M120 170 H172 L278 340 V170 H330 V420 H278 L172 250 V420 H120 Z' fill='%23F5F8FB'/%3E%3Cpath d='M350 166 L436 80 M381 80 h55 v55' stroke='%2338BDF8' stroke-width='26' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -33,7 +35,7 @@
     --line:#D8E0E8;
     --signal:#13B0A2;
     --signal-glow:#39D8C9;
-    --signal-deep:#0B8478;
+    --signal-deep:#08756A;
     --shadow:0 1px 2px rgba(12,28,44,.04),0 12px 32px rgba(12,28,44,.07);
     --shadow-lg:0 30px 70px rgba(12,28,44,.16);
     --r:14px;
@@ -90,6 +92,9 @@
   .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
   .btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
   .btn-ghost-light:hover{border-color:#fff;transform:translateY(-2px)}
+  /* keeps the pointer on a button after it lifts, so it doesn't jitter at the edge */
+  .btn{position:relative}
+  .btn:hover::after{content:"";position:absolute;left:0;right:0;top:100%;height:4px}
   .btn .arrow{transition:transform .18s ease}
   .btn:hover .arrow{transform:translateX(3px)}
 
@@ -146,7 +151,7 @@
   }
   .hero-grid{
     display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;
-    padding:clamp(56px,9vw,108px) 0 clamp(64px,9vw,112px);position:relative;z-index:2;
+    padding-top:clamp(56px,9vw,108px);padding-bottom:clamp(64px,9vw,112px);position:relative;z-index:2;
   }
   .hero .eyebrow{color:var(--signal-glow)}
   .hero .eyebrow::before{background:var(--signal-glow)}
@@ -179,13 +184,13 @@
   .status{display:flex;align-items:center;gap:9px;font-family:'Inter',sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.05em;color:rgba(231,239,245,.85)}
   .dot{width:9px;height:9px;border-radius:50%;background:var(--signal-glow);box-shadow:0 0 0 0 rgba(57,216,201,.6);animation:pulse 2s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(57,216,201,.55)}70%{box-shadow:0 0 0 11px rgba(57,216,201,0)}100%{box-shadow:0 0 0 0 rgba(57,216,201,0)}}
-  .panel-tag{font-family:'Inter',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.08em;color:rgba(231,239,245,.45)}
+  .panel-tag{font-family:'Inter',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.08em;color:rgba(231,239,245,.75)}
 
   .wave{display:flex;align-items:flex-end;gap:3px;height:46px;margin-bottom:20px;padding:0 2px}
   .wave i{flex:1;background:linear-gradient(180deg,var(--signal-glow),var(--signal));border-radius:3px;opacity:.85;animation:bar 1.4s ease-in-out infinite}
   @keyframes bar{0%,100%{height:18%}50%{height:100%}}
 
-  .feed{display:flex;flex-direction:column;gap:10px;min-height:208px}
+  .feed{display:flex;flex-direction:column;gap:10px;min-height:384px}
   .event{
     display:flex;gap:12px;align-items:flex-start;
     background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);
@@ -199,11 +204,11 @@
   .ev-body{flex:1;min-width:0}
   .ev-title{font-weight:600;font-size:.9rem;color:#fff}
   .ev-sub{font-size:.8rem;color:rgba(231,239,245,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .ev-time{font-family:'Inter',sans-serif;font-weight:600;font-size:.7rem;color:rgba(231,239,245,.4);flex:none}
+  .ev-time{font-family:'Inter',sans-serif;font-weight:600;font-size:.7rem;color:rgba(231,239,245,.7);flex:none}
 
   /* ---------- problem band ---------- */
   .band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .band-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center;padding:clamp(56px,8vw,92px) 0}
+  .band-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center;padding-top:clamp(56px,8vw,92px);padding-bottom:clamp(56px,8vw,92px)}
   .band h2{font-size:clamp(1.85rem,3.4vw,2.7rem);margin:18px 0 0}
   .band p{color:var(--ink-soft);margin-top:18px;font-size:1.06rem;max-width:46ch}
   .leak{display:flex;flex-direction:column;gap:14px}
@@ -260,8 +265,8 @@
 
   /* about */
   .about-inner{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
-  .about p{color:var(--ink-soft);font-size:1.06rem;margin-top:18px}
-  .about p:first-of-type{margin-top:24px}
+  .about-inner>.r>p{color:var(--ink-soft);font-size:1.06rem;margin-top:18px}
+  .about-inner>.r>p:first-of-type{margin-top:24px}
   .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
   .pill{font-family:'Inter',sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.04em;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
   .coords{
@@ -293,7 +298,7 @@
   }
   .cta-form input::placeholder{color:rgba(231,239,245,.5)}
   .cta-form input:focus{outline:2px solid var(--signal-glow);outline-offset:2px;background:rgba(255,255,255,.12)}
-  .cta-note{font-family:'Inter',sans-serif;font-weight:600;font-size:.76rem;color:rgba(231,239,245,.5);margin-top:20px;position:relative;z-index:2}
+  .cta-note{font-family:'Inter',sans-serif;font-weight:600;font-size:.76rem;color:rgba(231,239,245,.75);margin-top:20px;position:relative;z-index:2}
   .cta-done{display:none;margin-top:30px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.1rem;color:var(--signal-glow);position:relative;z-index:2}
   .cta-error{display:none;margin-top:24px;font-size:.98rem;color:#FFC9C4;position:relative;z-index:2}
 
@@ -303,17 +308,28 @@
   .foot-brand{max-width:300px}
   .foot-brand p{color:var(--ink-soft);font-size:.92rem;margin-top:12px}
   .foot-cols{display:flex;gap:64px;flex-wrap:wrap}
-  .foot-col h4{font-family:'Inter',sans-serif;font-weight:600;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:14px;font-weight:700}
+  .foot-col .fh{line-height:1.6;font-family:'Inter',sans-serif;font-weight:600;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:14px;font-weight:700}
   .foot-col a{display:block;font-size:.94rem;color:var(--ink);padding:5px 0;margin-bottom:2px}
   .foot-col a:hover{color:var(--signal-deep)}
   .foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-family:'Inter',sans-serif;font-weight:600;font-size:.76rem;color:var(--ink-soft);letter-spacing:.03em}
+
+  /* skip link, phone number, form label, Google section */
+  .skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:8px}
+  .skip:focus{top:12px}
+  [data-phone][hidden]{display:none!important}
+  .hero-phone{margin-top:20px;font-weight:600;color:#fff}
+  .hero-phone a,.cta-phone a{text-decoration:underline}
+  .cta-label{display:block;width:100%;font-weight:600;font-size:.95rem}
+  .cta-note a{text-decoration:underline}
+  .gads p{max-width:62ch}
+  .gads .src a{color:var(--signal-deep);text-decoration:underline}
 
   /* reveal */
   .r{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
   .r.in{opacity:1;transform:none}
 
   /* floating CTA — visible only between the hero and the contact section */
-  .float-cta{
+  .btn.float-cta{
     position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:60;
     box-shadow:0 12px 32px rgba(12,28,44,.32);
     opacity:0;transform:translateY(14px);pointer-events:none;
@@ -338,7 +354,7 @@
   }
 
   @media(max-width:640px){
-    .wrap{padding:0 20px}
+    .wrap{padding-left:20px;padding-right:20px}
     .svc-grid{grid-template-columns:1fr}
     /* keep stats as a tidy 2x2 grid rather than one long column */
     .stat-grid{grid-template-columns:1fr 1fr;gap:12px}
@@ -347,9 +363,8 @@
     .nav-inner{height:64px}
     .btn{padding:.8em 1.25em;font-size:.94rem}
     .head{margin-bottom:36px}
-    .band p,.head p,.about p{font-size:1rem}
+    .band p,.head p,.about-inner>.r>p{font-size:1rem}
     .panel{padding:18px}
-    .feed{min-height:0}
     /* wrap feed text instead of truncating on small screens */
     .ev-sub{white-space:normal;overflow:visible;text-overflow:clip}
     /* hero stat strip: even 3-up grid instead of ragged wrap */
@@ -364,11 +379,11 @@
     .cta-form .btn{justify-content:center}
     .foot-cols{gap:36px}
     .foot-inner{gap:36px}
-    .float-cta{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+    .btn.float-cta{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
   }
 
   @media(max-width:400px){
-    .wrap{padding:0 16px}
+    .wrap{padding-left:16px;padding-right:16px}
     .hero h1{font-size:2.15rem}
     .hero .lede{font-size:1rem}
     .hero-foot b{font-size:1.1rem}
@@ -392,6 +407,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <!-- NAV -->
 <header class="nav" id="nav">
@@ -401,8 +417,8 @@
       <span style="color:var(--ink)">Navi<b style="font-weight:400;color:var(--ink-soft)"> Marketing</b></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a class="nl" href="#services">Services</a>
       <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#services">Other services</a>
       <a class="nl" href="#results">Why it pays</a>
       <a class="nl" href="#about">About</a>
     </nav>
@@ -415,37 +431,40 @@
     </div>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-    <a href="#services">Services</a>
     <a href="#how">How it works</a>
+    <a href="#services">Other services</a>
     <a href="#results">Why it pays</a>
     <a href="#about">About</a>
+    <a data-phone hidden></a>
     <a href="#contact">Book a call →</a>
   </nav>
 </header>
 
+<main id="main">
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="eyebrow">AI built for local business</span>
-      <h1>Turn missed calls and dead leads into <span class="hl">booked revenue</span>.</h1>
-      <p class="lede">We build and run the AI that answers your phone, follows up with every lead, and keeps your calendar full. You run the business. We handle what falls through the cracks.</p>
+      <span class="eyebrow">Missed-call recovery for Tampa HVAC</span>
+      <h1>Nobody picked up. The caller <span class="hl">still gets an answer</span>.</h1>
+      <p class="lede">When your shop can't get to the phone, the caller gets answered or texted back and can book a visit. Built for owner-run HVAC shops in Tampa. We set it up and keep it running.</p>
       <div class="hero-actions">
         <a class="btn btn-signal" href="#contact">Book a 15-minute call <span class="arrow">→</span></a>
-        <a class="btn btn-ghost-light" href="#services">See what we build</a>
+        <a class="btn btn-ghost-light" href="#how">See how it works</a>
       </div>
+      <p class="hero-phone" data-phone-wrap hidden>Or call <a data-phone></a></p>
       <div class="hero-foot">
-        <div><b>&lt;2 rings</b>Every call answered</div>
-        <div><b>24/7</b>Never closed, never asleep</div>
-        <div><b>&lt;60 sec</b>Lead follow-up time</div>
+        <div><b>Answered</b>or texted back</div>
+        <div><b>24/7</b>Nights and weekends too</div>
+        <div><b>Booked</b>on your calendar</div>
       </div>
     </div>
 
     <!-- SIGNATURE: live signal panel -->
-    <div class="panel" aria-label="Live example of Navi handling business activity">
+    <div class="panel" role="group" aria-label="Made-up example of a missed call being handled">
       <div class="panel-top">
-        <div class="status"><span class="dot"></span> Navi is online</div>
-        <div class="panel-tag">LIVE FEED</div>
+        <div class="status"><span class="dot"></span> A missed call, step by step</div>
+        <div class="panel-tag">EXAMPLE</div>
       </div>
       <div class="wave" aria-hidden="true">
         <i style="animation-delay:0s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.2s"></i>
@@ -464,13 +483,74 @@
   <div class="wrap band-inner">
     <div class="r">
       <span class="eyebrow">The leak</span>
-      <h2>Most businesses lose money before lunch.</h2>
-      <p>It is rarely a marketing problem. It is a follow-through problem. The call comes in and nobody picks up. The lead fills out a form and waits two days for a reply. By then they have already hired someone else.</p>
+      <h2>The AC is out. They need someone to pick up.</h2>
+      <p>A homeowner with no cooling is not going to leave a voicemail and wait. If you can't answer, they call the next shop on the list.</p>
     </div>
     <div class="leak r">
-      <div class="leak-row"><span class="x">!</span><p><b>The missed call.</b> 1 in 4 calls to small businesses go unanswered, and most callers never try twice.</p></div>
-      <div class="leak-row"><span class="x">!</span><p><b>The slow reply.</b> A lead is far more likely to book the business that answers first, not the best one.</p></div>
-      <div class="leak-row"><span class="x">!</span><p><b>The forgotten quote.</b> Quotes sit in an inbox with no follow-up, and the job quietly goes cold.</p></div>
+      <div class="leak-row"><span class="x">!</span><p><b>The missed call.</b> You are on a roof or in an attic and the phone is in the truck.</p></div>
+      <div class="leak-row"><span class="x">!</span><p><b>The slow reply.</b> You call back after the job. By then someone else is on the way.</p></div>
+      <div class="leak-row"><span class="x">!</span><p><b>The after-hours call.</b> The system quits at 9 PM and the office closed at five.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how block" id="how">
+  <div class="wrap">
+    <div class="head r">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps. Usually live within a week.</h2>
+      <p>No long onboarding, no thick contracts. We do the setup so you can keep doing your job.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal r">
+        <div class="sn">STEP 01</div>
+        <h3>We look at your missed calls</h3>
+        <p>A 15-minute call to find out when you miss calls and what happens to them now.</p>
+        <div class="track"><i></i></div>
+      </div>
+      <div class="step reveal r">
+        <div class="sn">STEP 02</div>
+        <h3>We build and connect it</h3>
+        <p>We connect it to your phone and calendar. You approve what it says and which times are open before it goes live.</p>
+        <div class="track"><i></i></div>
+      </div>
+      <div class="step reveal r">
+        <div class="sn">STEP 03</div>
+        <h3>It runs without you</h3>
+        <p>When you can't answer, it does. You get a text with the details, and we keep it running.</p>
+        <div class="track"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="block" id="results">
+  <div class="wrap results-inner">
+    <div class="r">
+      <span class="eyebrow">Why it pays</span>
+      <p class="quote">A missed call is a customer <span class="hl">calling your competitor.</span></p>
+      <p class="quote-sub">Look at last week's missed calls and count how many could have been jobs. That is the number we work on.</p>
+    </div>
+    <div class="stat-grid">
+      <div class="stat r"><div class="big"><em>24/7</em></div><div class="lab">Coverage when you can't answer</div></div>
+      <div class="stat r"><div class="big">15<em> min</em></div><div class="lab">First call to see if it fits</div></div>
+      <div class="stat r"><div class="big">1<em> text</em></div><div class="lab">To you with the caller's details</div></div>
+      <div class="stat r"><div class="big">1<em> screen</em></div><div class="lab">Calls, leads, and bookings in view</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE LOCAL SERVICES ADS -->
+<section class="band gads" id="google-ads">
+  <div class="wrap" style="padding-top:clamp(56px,8vw,92px);padding-bottom:clamp(56px,8vw,92px)">
+    <div class="r">
+      <span class="eyebrow">If you run Local Services Ads</span>
+      <h2>Google can charge you for a call you missed.</h2>
+      <p>If a customer calls from your ad during your business hours, nobody answers, and they stay on the line for more than 20 seconds, Google counts it as a lead. That includes calls that go to voicemail.</p>
+      <p>We can't stop that charge. We can help you get a shot at the job you are paying for.</p>
+      <p class="src"><a href="https://support.google.com/localservices/answer/7195435?hl=en" target="_blank" rel="noopener">Read the rule on Google's help page</a></p>
     </div>
   </div>
 </section>
@@ -479,16 +559,16 @@
 <section class="block" id="services">
   <div class="wrap">
     <div class="head r">
-      <span class="eyebrow">What we build</span>
-      <h2>Five systems that plug the leaks.</h2>
-      <p>We do not sell software you have to learn. We set up the parts that make the phone ring and the calendar fill, connect them to your business, and keep them running.</p>
+      <span class="eyebrow">Other services</span>
+      <h2>What else we can set up.</h2>
+      <p>Missed calls come first. Once those are handled, these are the other parts we can set up and run for you.</p>
     </div>
     <div class="svc-grid">
       <div class="card r">
         <span class="num">01</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
         <h3>AI receptionist</h3>
-        <p>Answers every call day or night. Books appointments, answers the common questions, and texts you the details. No voicemail, no lost jobs.</p>
+        <p>Answers every call day or night. Books appointments, answers the common questions, and texts you the details.</p>
       </div>
       <div class="card r">
         <span class="num">02</span>
@@ -516,57 +596,9 @@
       </div>
       <div class="card r" style="background:var(--ink);color:#fff;border-color:var(--ink);display:flex;flex-direction:column;justify-content:center">
         <h3 style="color:#fff">Not sure where to start?</h3>
-        <p style="color:rgba(231,239,245,.75)">Most owners do not need all five. We find the one or two that move revenue first.</p>
-        <a class="btn btn-signal" href="#contact" style="margin-top:18px;align-self:flex-start">Find my leak <span class="arrow">→</span></a>
+        <p style="color:rgba(231,239,245,.75)">Most owners do not need all of this. Start with the calls you miss.</p>
+        <a class="btn btn-signal" href="#contact" style="margin-top:18px;align-self:flex-start">Book a call <span class="arrow">→</span></a>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="how block" id="how">
-  <div class="wrap">
-    <div class="head r">
-      <span class="eyebrow">How it works</span>
-      <h2>Three steps. Usually live within a week.</h2>
-      <p>No long onboarding, no thick contracts. We do the setup so you can keep doing your job.</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal r">
-        <div class="sn">STEP 01</div>
-        <h3>We map the leak</h3>
-        <p>A 15-minute call to find where revenue slips out: missed calls, slow follow-up, a site that does not convert.</p>
-        <div class="track"><i></i></div>
-      </div>
-      <div class="step reveal r">
-        <div class="sn">STEP 02</div>
-        <h3>We build and connect it</h3>
-        <p>We set up the AI and wire it into your phone, calendar, and inbox. You approve how it sounds before it goes live.</p>
-        <div class="track"><i></i></div>
-      </div>
-      <div class="step reveal r">
-        <div class="sn">STEP 03</div>
-        <h3>It runs without you</h3>
-        <p>It works every day on its own. You watch the bookings land, and we keep tuning it as you grow.</p>
-        <div class="track"><i></i></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- RESULTS -->
-<section class="block" id="results">
-  <div class="wrap results-inner">
-    <div class="r">
-      <span class="eyebrow">Why it pays</span>
-      <p class="quote">A missed call is a customer <span class="hl">calling your competitor.</span></p>
-      <p class="quote-sub">The math is simple. If answering one more call a day books one more job a week, the system pays for itself fast. Everything we build is pointed at that number.</p>
-    </div>
-    <div class="stat-grid">
-      <div class="stat r"><div class="big"><em>24/7</em></div><div class="lab">Coverage with zero overtime</div></div>
-      <div class="stat r"><div class="big">&lt;1<em> min</em></div><div class="lab">From new lead to first reply</div></div>
-      <div class="stat r"><div class="big">0<em> jobs</em></div><div class="lab">Lost to a full voicemail box</div></div>
-      <div class="stat r"><div class="big">1<em> screen</em></div><div class="lab">Calls, leads, and bookings in view</div></div>
     </div>
   </div>
 </section>
@@ -577,7 +609,7 @@
     <div class="r">
       <span class="eyebrow">Who we are</span>
       <h2 style="font-size:clamp(1.9rem,3.4vw,2.6rem);margin-top:18px">Built for owners, not engineers.</h2>
-      <p>Navi Marketing is a small team that builds AI systems for local businesses. We are based in Jacksonville and we work with owners who would rather grow than fight with another piece of software.</p>
+      <p>Navi Marketing is a small team that builds AI systems for local businesses. We are based in Jacksonville, and right now we are focused on HVAC shops in Tampa.</p>
       <p>We keep it plain. No jargon, no long contracts, no system you have to babysit. Just the parts that make the phone ring and the calendar fill, set up and running for you.</p>
       <div class="pills">
         <span class="pill">No long contracts</span>
@@ -602,19 +634,23 @@
 <section class="block" id="contact">
   <div class="wrap">
     <div class="cta r">
-      <h2>Let's find where you're losing revenue.</h2>
+      <h2>Let's find out how many calls you miss.</h2>
       <p>Leave your email and we will set up a 15-minute call. We will tell you the one fix worth making first, even if you never hire us.</p>
       <div class="cta-form" id="ctaForm">
-        <input type="email" id="email" placeholder="you@yourbusiness.com" aria-label="Your email" autocomplete="email">
+        <label class="cta-label" for="email">Your email</label>
+        <input type="email" id="email" placeholder="you@yourbusiness.com" autocomplete="email" required aria-describedby="ctaError">
         <input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
         <button class="btn btn-signal" type="button" id="ctaBtn">Book my call <span class="arrow">→</span></button>
       </div>
-      <div class="cta-done" id="ctaDone">Got it. We will reach out within one business day.</div>
-      <div class="cta-error" id="ctaError">Something went wrong. Email us directly at <a href="mailto:soonaviscaling@gmail.com" style="color:#fff;text-decoration:underline">soonaviscaling@gmail.com</a>.</div>
-      <div class="cta-note">No spam. No pressure. Just a straight answer.</div>
+      <div class="cta-done" id="ctaDone" role="status">Got it. We will reach out within one business day.</div>
+      <div class="cta-error" id="ctaError" role="alert">Something went wrong. Email us directly at <a href="mailto:soonaviscaling@gmail.com" style="color:#fff;text-decoration:underline">soonaviscaling@gmail.com</a>.</div>
+      <div class="cta-note">No spam. No pressure. Just a straight answer. <a href="/privacy.html">Privacy</a></div>
+      <p class="cta-phone" data-phone-wrap hidden>Or call <a data-phone></a></p>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 <footer>
@@ -625,27 +661,29 @@
           <svg class="mark" viewBox="0 0 512 512" fill="none" aria-hidden="true"><defs><linearGradient id="navimark2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16334E"/><stop offset="1" stop-color="#0A1826"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#navimark2)"/><path d="M120 170 H172 L278 340 V170 H330 V420 H278 L172 250 V420 H120 Z" fill="#F5F8FB"/><path d="M350 166 L436 80 M381 80 h55 v55" stroke="#38BDF8" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span style="color:var(--ink)">Navi<b style="font-weight:400;color:var(--ink-soft)"> Marketing</b></span>
         </a>
-        <p>AI systems that make the phone ring and the calendar fill, built for local businesses.</p>
+        <p>Missed-call recovery for HVAC shops in Tampa.</p>
       </div>
       <div class="foot-cols">
         <div class="foot-col">
-          <h4>Services</h4>
+          <h3 class="fh">Services</h3>
           <a href="#services">AI receptionist</a>
           <a href="#services">Lead generation</a>
           <a href="#services">Automated follow-up</a>
           <a href="#services">Websites</a>
         </div>
         <div class="foot-col">
-          <h4>Company</h4>
+          <h3 class="fh">Company</h3>
           <a href="#how">How it works</a>
           <a href="#results">Why it pays</a>
           <a href="#about">About</a>
           <a href="#contact">Book a call</a>
         </div>
         <div class="foot-col">
-          <h4>Contact</h4>
+          <h3 class="fh">Contact</h3>
           <a href="mailto:soonaviscaling@gmail.com">soonaviscaling@gmail.com</a>
+          <a data-phone hidden></a>
           <a href="#contact">Jacksonville, FL</a>
+          <a href="/privacy.html">Privacy</a>
         </div>
       </div>
     </div>
@@ -660,6 +698,19 @@
 <a class="btn btn-signal float-cta" id="floatCta" href="#contact" aria-hidden="true" tabindex="-1">Book a call <span class="arrow">→</span></a>
 
 <script>
+  // ===================================================================
+  // PHONE NUMBER: put your business number between the quotes, for example
+  // '(813) 555-0100'. While it is empty, no phone number shows anywhere.
+  // ===================================================================
+  const PHONE_NUMBER = '';
+  if(PHONE_NUMBER){
+    const digits=PHONE_NUMBER.replace(/\D/g,'');
+    document.querySelectorAll('[data-phone]').forEach(a=>{
+      a.textContent=PHONE_NUMBER;a.href='tel:+'+(digits.length===10?'1'+digits:digits);a.hidden=false;
+    });
+    document.querySelectorAll('[data-phone-wrap]').forEach(e=>{e.hidden=false;});
+  }
+
   // nav border on scroll
   const nav=document.getElementById('nav');
   addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10));
@@ -674,6 +725,7 @@
     menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
   });
   mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&mobileMenu.classList.contains('open')){closeMenu();menuBtn.focus();}});
 
   // floating CTA — show after the hero scrolls away, hide once the contact
   // form or footer is on screen (the button would be redundant there)
@@ -703,13 +755,13 @@
   },{threshold:.15});
   document.querySelectorAll('.r').forEach(el=>io.observe(el));
 
-  // live feed (signature)
+  // example feed: one made-up missed call, plays once
   const events=[
-    {t:'Call answered',s:'New caller, kitchen leak. Booked Tue 10:00 AM.',time:'now',ic:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>'},
-    {t:'Lead captured',s:'Sarah M. requested a quote from the website.',time:'12s',ic:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>'},
-    {t:'Follow-up sent',s:'Text + email to Sarah. Awaiting reply.',time:'31s',ic:'<path d="M4 4h16v16H4z" opacity="0"/><polyline points="22,6 12,13 2,6"/><path d="M2 6h20v12H2z" fill="none"/>'},
-    {t:'Reply received',s:'"Yes, Thursday works." Sending booking link.',time:'1m',ic:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'},
-    {t:'Appointment booked',s:'Thursday 2:00 PM added to your calendar.',time:'2m',ic:'<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>'}
+    {t:'Missed call',s:'Homeowner in Tampa. Shop is out on a job.',time:'2:14 PM',ic:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>'},
+    {t:'Caller answered',s:'AC is running but blowing warm air.',time:'2:14 PM',ic:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>'},
+    {t:'Details taken',s:'Name, address and callback number.',time:'2:15 PM',ic:'<path d="M4 4h16v16H4z" opacity="0"/><polyline points="22,6 12,13 2,6"/><path d="M2 6h20v12H2z" fill="none"/>'},
+    {t:'Time picked',s:'Caller takes one of the open times.',time:'2:16 PM',ic:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'},
+    {t:'Visit booked',s:'Thursday 2:00 PM. Owner gets a text.',time:'2:16 PM',ic:'<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>'}
   ];
   const feed=document.getElementById('feed');
   const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -724,15 +776,13 @@
   }
 
   if(reduce){
-    events.slice(0,4).forEach(e=>{const el=makeEvent(e);el.classList.remove('show');el.style.opacity=1;el.style.transform='none';feed.appendChild(el);});
+    events.forEach(e=>{const el=makeEvent(e);el.classList.remove('show');el.style.opacity=1;el.style.transform='none';feed.appendChild(el);});
   }else{
     let i=0;
     function tick(){
-      const el=makeEvent(events[i%events.length]);
-      feed.prepend(el);
-      while(feed.children.length>4){feed.removeChild(feed.lastChild);}
+      feed.appendChild(makeEvent(events[i]));
       i++;
-      setTimeout(tick,2600);
+      if(i<events.length)setTimeout(tick,1600);
     }
     tick();
   }
@@ -804,9 +854,9 @@
   "@context":"https://schema.org",
   "@type":"LocalBusiness",
   "name":"Navi Marketing",
-  "description":"AI systems that answer your phone, follow up with every lead, and keep your calendar full — built for local businesses.",
+  "description":"Missed-call recovery for owner-run HVAC shops in Tampa.",
   "email":"soonaviscaling@gmail.com",
-  "areaServed":"Jacksonville, FL",
+  "areaServed":"Tampa, FL",
   "address":{"@type":"PostalAddress","addressLocality":"Jacksonville","addressRegion":"FL","addressCountry":"US"}
 }
 </script>
